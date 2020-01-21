@@ -1,0 +1,2 @@
+- I guess you need to know how many LEDs are linked to the system before you can adapt what Jonathan did?
+- Or we use a different interface?
